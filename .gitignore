@@ -1,0 +1,4 @@
+Trush/
+__pycache__/
+*.pyc
+.~lock.*
